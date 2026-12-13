@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "Heartbeat") (type "KiCad") (uri "${KIPRJMOD}/footprints/Heartbeat.pretty") (options "") (descr "Project-verified footprints from manufacturer datasheets"))
+)

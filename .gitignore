@@ -1,0 +1,21 @@
+# KiCad temporary, lock, backup, and local user state files
+*~
+~*
+*.lck
+*.bak
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-backups/
+fp-info-cache
+sym-lib-table.lock
+fp-lib-table.lock
+*.kicad_prl
+
+# Local tool caches & machine-specific analysis outputs
+.history/
+.kicad-mcp/
+analysis/
+output/
+__pycache__/
+.DS_Store
+Thumbs.db
